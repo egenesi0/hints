@@ -3,7 +3,7 @@
 ## Install
 
 ```bash
-git clone https://github.com/acrazypie/hints.git
+git clone https://github.com/egenesi0/hints.git
 cd hints
 ./install.sh
 ```

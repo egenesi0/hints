@@ -11,7 +11,7 @@ exports. It works in a terminal app first. A small web app is optional.
 You need Python 3.12 or newer, and a free Last.fm account (for the key). Then run:
 
 ```bash
-git clone https://github.com/acrazypie/hints.git
+git clone https://github.com/egenesi0/hints.git
 cd hints
 ./install.sh
 ```
