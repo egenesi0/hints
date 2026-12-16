@@ -64,3 +64,7 @@ If hints helps you, you can support the work with a donation or see what else I 
 ## License
 
 GNU General Public License v3.0. See [LICENSE](LICENSE).
+
+## Development
+
+[Claude](https://claude.ai), Anthropic's AI assistant, is used to assist in the development of this project.
